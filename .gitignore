@@ -85,6 +85,9 @@ package-lock.json
 yarn.lock
 pnpm-lock.yaml
 
+# 明确排除 Node.js 依赖目录
+node_modules/
+
 # Java
 *.class
 *.jar
