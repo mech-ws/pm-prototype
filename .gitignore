@@ -132,7 +132,7 @@ dist/
 *.min.css
 
 # ==================== 项目特定 ====================
-# AI 工具自动生成文件
+# Trae 自动生成文件
 .trae/documents/
 specs/
 
@@ -146,7 +146,7 @@ Prototype/*.pen.bak
 PM_Agent/state/prd_preview*.html
 
 # 内部流程文档（不公开）
-GIT_WORKFLOW.md
+PUBLISH_GUIDE.md
 
 # ==================== 私有内容（不提交到远程） ====================
 # PRD 目录内容（保留目录结构）
