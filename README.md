@@ -30,7 +30,9 @@ PM Prototype 是一个智能化的产品经理工具箱，通过 AI Agent 辅助
 - 验收标准（Given/When/Then）
 
 ### 3. **快速原型开发**
-- Vue3 + Vite 前端原型
+- **Pencil 原型** - 可视化线框图设计草图（`.pen` 文件）
+- **HTML 原型** - 快速交互预览（单文件 HTML）
+- **Vue3 原型** - 正式开发原型（Vite + Vue3 项目）
 - 组件化 UI 构建
 - 模拟数据展示
 - 支持单页/多页应用模式
@@ -44,7 +46,7 @@ PM Prototype 是一个智能化的产品经理工具箱，通过 AI Agent 辅助
 ---
 
 ## 📦 项目结构
-
+**pat-pencil和prd-render-vue3中分别有UX规范，根据自己项目情况，让AI直接条件即可**
 ```
 PM-Prototype/
 ├── PM_Agent/              # AI Agent 配置
@@ -58,7 +60,7 @@ PM-Prototype/
 ├── Prototype/             # 原型文件
 │   ├── vue3-app/         # Vue3 原型工程（运行时生成）
 │   └── .gitkeep
-├── .trae/                 # Trae IDE 配置与 Skills
+├── .trae/                 # Trae Rule 与 Skills
 │   ├── rules/
 │   └── skills/
 ├── README.md
@@ -161,13 +163,13 @@ AI 会：
 | 原型类型 | 命令 | 用途 | 输出格式 |
 |---------|------|------|---------|
 | **HTML 原型** | `/html` | 快速预览、演示 | `.html` |
-| **Pencil 原型** | `/pux` | 设计草图、线框图 | `.pen` |
-| **Vue3 原型** | `/vue3` | 正式开发原型 | Vue 项目 |
+| **Pencil 原型** | `/pux` | 高保真设计图 | `.pen` |
+| **Vue3 原型** | `/vue3` | 高保真正式原型 | Vue 项目 |
 
-**推荐使用流程**：
-1. 早期阶段：使用 `/pux` 生成 Pencil 草图，快速讨论页面布局
-2. 中期阶段：使用 `/html` 生成交互预览，验证用户体验
-3. 后期阶段：使用 `/vue3` 生成正式原型，用于开发参考
+**使用流程只需达到目的就好，无强约束**：
+1. 使用 `/html` 生成交互预览，此阶段未增加交互和样式约束，目的是灵感和业务检查。
+2. 使用 `/pux` 生成 Pencil 草图，快速讨论页面布局，UX小伙伴的主要工具，也可以和PRD一起给到开发团队，直接Vibe Coding。
+3. 使用 `/vue3` 生成正式原型，将PRD和VUE原型给到开发团队，直接Vibe Coding
 
 ### 可用命令
 
