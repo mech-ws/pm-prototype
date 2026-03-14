@@ -1,0 +1,40 @@
+# Prototype 原型目录
+
+本目录用于存放产品原型文件。
+
+## 目录结构
+
+- `vue3-app/` - Vue3 前端原型工程（正式原型）
+  - 基于 Vite + Vue3 构建
+  - 使用模拟数据，无后端依赖
+  - 由 `/vue3` 命令生成/维护
+
+- `*.pen` - Pencil 原型文件（设计草图）
+  - 由 `/pux` 命令生成/更新
+  - 需要 Pencil 原型工具支持
+
+## 使用说明
+
+### Vue3 原型
+
+```powershell
+# 生成/更新正式原型
+/vue3
+```
+
+输出目录：`Prototype/vue3-app/`
+
+### Pencil 原型
+
+```powershell
+# 生成/更新 Pencil 原型
+/pux
+```
+
+输出文件：`Prototype/*.pen`
+
+## 注意事项
+
+- Vue3 原型仅用于前端展示，不包含后端代码
+- 原型使用模拟数据，不包含真实接口
+- Pencil 文件需要 Pencil 工具才能查看和编辑

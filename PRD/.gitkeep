@@ -1,0 +1,23 @@
+# PRD 目录
+
+本目录用于存放需求文档（PRD）和相关变更记录。
+
+## 目录结构
+
+- `prd.md` - 主 PRD 文档（由 PM Agent 生成）
+- `changes.md` - 变更记录（由 PM Agent 维护）
+- `prd_pre.md` - 过程预览稿（讨论阶段使用）
+- `archive/` - 历史版本归档
+
+## 使用说明
+
+1. 本目录内容由 PM Agent 自动生成和维护
+2. 首次使用时执行 `/write` 命令生成 `prd.md`
+3. 执行 `/write-pre` 生成过程预览稿 `prd_pre.md`
+4. 执行 `/write new` 创建新版本并归档
+
+## 注意事项
+
+- 不要手动编辑 `prd.md` 和 `changes.md`
+- 所有文档应通过 PM Agent 命令生成
+- 归档版本存放在 `PRD/archive/` 目录

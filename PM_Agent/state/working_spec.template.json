@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "unit_def_version": 1,
+  "paths": {
+    "working_spec": "PM_Agent/state/working_spec.json",
+    "prd": "PRD/prd.md",
+    "changes": "PRD/changes.md"
+  },
+  "baseline": {
+    "computed_at": "",
+    "working_spec_last_updated": "",
+    "spec_hash": "",
+    "unit_hashes": {}
+  },
+  "current": {
+    "computed_at": "",
+    "working_spec_last_updated": "",
+    "spec_hash": "",
+    "unit_hashes": {}
+  },
+  "pending": {
+    "updated_at": "",
+    "units": []
+  }
+}
