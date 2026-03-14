@@ -2,10 +2,6 @@
 
 🚀 **AI 驱动的产品经理原型工具** - 通过自然语言对话快速生成产品需求文档（PRD）和可交互原型
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Vue 3](https://img.shields.io/badge/Vue-3.x-green.svg)](https://vuejs.org/)
-[![Vite](https://img.shields.io/badge/Vite-latest-purple.svg)](https://vitejs.dev/)
-
 ---
 
 ## 📖 简介
@@ -47,19 +43,6 @@ PM Prototype 是一个智能化的产品经理工具箱，通过 AI Agent 辅助
 
 ---
 
-## 🛠️ 技术栈
-
-| 分类 | 技术 |
-|------|------|
-| **前端框架** | Vue 3 |
-| **构建工具** | Vite |
-| **AI Agent** | Trae AI |
-| **原型工具** | Pencil（可选） |
-| **状态管理** | Working Spec JSON |
-| **文档格式** | Markdown |
-
----
-
 ## 📦 项目结构
 
 ```
@@ -90,7 +73,7 @@ PM-Prototype/
 
 - Node.js 16+ 
 - npm 或 yarn
-- Trae IDE（推荐）
+- Trae IDE
 
 ### 安装步骤
 
@@ -153,6 +136,39 @@ AI 会：
 
 生成可交互的 HTML 原型预览
 
+#### 5. 生成 Pencil 原型（`/pux`）
+```
+/pux
+```
+
+生成 Pencil 原型文件（`.pen`），使用 Trae 的 Pencil 插件进行可视化设计。
+
+**Pencil 原型特点**：
+- 🎨 可视化线框图设计
+- 📐 快速页面布局草图
+- 🔗 页面间跳转关系
+- 💾 在 Trae 中直接编辑和预览
+
+**使用 Pencil 原型**：
+1. 在 Trae 中打开生成的 `.pen` 文件
+2. 使用 Pencil 插件编辑线框图
+3. 导出为图片或 PDF 用于分享
+
+---
+
+### 原型类型对比
+
+| 原型类型 | 命令 | 用途 | 输出格式 |
+|---------|------|------|---------|
+| **HTML 原型** | `/html` | 快速预览、演示 | `.html` |
+| **Pencil 原型** | `/pux` | 设计草图、线框图 | `.pen` |
+| **Vue3 原型** | `/vue3` | 正式开发原型 | Vue 项目 |
+
+**推荐使用流程**：
+1. 早期阶段：使用 `/pux` 生成 Pencil 草图，快速讨论页面布局
+2. 中期阶段：使用 `/html` 生成交互预览，验证用户体验
+3. 后期阶段：使用 `/vue3` 生成正式原型，用于开发参考
+
 ### 可用命令
 
 | 命令 | 说明 |
@@ -167,55 +183,4 @@ AI 会：
 
 ---
 
-## 🤝 贡献指南
-
-欢迎贡献！请遵循以下步骤：
-
-1. Fork 本仓库
-2. 创建特性分支 (`git checkout -b feature/AmazingFeature`)
-3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
-4. 推送到分支 (`git push origin feature/AmazingFeature`)
-5. 开启 Pull Request
-
-详见 [CONTRIBUTING.md](CONTRIBUTING.md)
-
----
-
-## 📄 许可证
-
-本项目采用 **MIT 许可证** - 查看 [LICENSE](LICENSE) 文件了解详情
-
-### MIT License 摘要
-
-✅ **允许**：
-- 商业使用
-- 修改源码
-- 分发
-- 私有使用
-
-⚠️ **条件**：
-- 保留版权和许可证声明
-
----
-
-## 🙏 致谢
-
-- [Vue.js](https://vuejs.org/) - 渐进式 JavaScript 框架
-- [Vite](https://vitejs.dev/) - 下一代前端构建工具
-- [Trae AI](https://trae.ai/) - AI 驱动的开发环境
-
----
-
-## 📬 联系方式
-
-- **作者**：patsyang
-- **GitHub**：[@patsyang](https://github.com/patsyang)
-- **Issues**：[问题反馈](https://github.com/patsyang/pm-prototype/issues)
-
----
-
-<div align="center">
-
-**Made with ❤️ by patsyang**
-
-</div>
+15035344@qq.com
