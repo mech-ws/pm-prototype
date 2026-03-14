@@ -1,0 +1,7 @@
+interface:
+  display_name: "PRD Render Vue3"
+  short_description: "基于正式PRD生成并持续维护Vue3正式前端原型"
+  default_prompt: "Use $prd-render-vue3 to generate or update a formal Vue3 prototype from PRD/prd.md."
+
+policy:
+  allow_implicit_invocation: false

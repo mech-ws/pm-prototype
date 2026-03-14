@@ -132,8 +132,9 @@ dist/
 *.min.css
 
 # ==================== 项目特定 ====================
-# Trae 自动生成文件
+# Trae 自动生成的运行时文件
 .trae/documents/
+.trae/state/
 specs/
 
 # PRD 增量状态（运行时生成）

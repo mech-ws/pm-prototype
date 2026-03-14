@@ -1,0 +1,94 @@
+{
+  "colors": {
+    "background": "#F0F2F5",
+    "foreground": "#303133",
+    "card": "#FFFFFF",
+    "cardForeground": "#303133",
+    "muted": "#F5F7FA",
+    "mutedForeground": "#909399",
+    "border": "#DCDFE6",
+    "input": "#DCDFE6",
+    "primary": "#FFCB33",
+    "primaryForeground": "#000000",
+    "secondary": "#FFFFFF",
+    "secondaryForeground": "#606266",
+    "accent": "#FFCB33",
+    "accentForeground": "#000000",
+    "success": "#52C41A",
+    "successForeground": "#FFFFFF",
+    "warning": "#FAAD14",
+    "warningForeground": "#000000",
+    "info": "#1677FF",
+    "infoForeground": "#FFFFFF",
+    "destructive": "#F56C6C",
+    "destructiveForeground": "#FFFFFF",
+    "overlay": "#00000066",
+    "menuBg": "#121D29",
+    "menuText": "#FFCB33",
+    "menuActive": "#FFCB33",
+    "tableHeader": "#EBEDF3",
+    "tableRow": "#FFFFFF",
+    "tableText": "#606266",
+    "tableBorder": "#EBEEF5"
+  },
+  "typography": {
+    "fontFamily": "\"Microsoft Yahei\", Arial, sans-serif",
+    "fontSize": {
+      "xs": "10px",
+      "sm": "12px",
+      "base": "14px",
+      "lg": "16px",
+      "xl": "18px",
+      "2xl": "20px",
+      "3xl": "24px",
+      "4xl": "32px"
+    },
+    "fontWeight": {
+      "normal": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "lineHeight": {
+      "tight": 1.2,
+      "normal": 1.4,
+      "relaxed": 1.5
+    }
+  },
+  "spacing": {
+    "0": "0px",
+    "1": "4px",
+    "2": "8px",
+    "3": "12px",
+    "4": "16px",
+    "5": "20px",
+    "6": "24px",
+    "8": "32px",
+    "10": "40px",
+    "12": "48px"
+  },
+  "radius": {
+    "sm": "4px",
+    "md": "6px",
+    "lg": "12px",
+    "xl": "16px",
+    "full": "9999px"
+  },
+  "shadow": {
+    "sm": "0 1px 2px rgba(0, 0, 0, 0.05)",
+    "md": "0 4px 6px rgba(0, 0, 0, 0.06)",
+    "lg": "0 8px 15px rgba(0, 0, 0, 0.08)"
+  },
+  "motion": {
+    "fast": "150ms",
+    "normal": "200ms",
+    "slow": "300ms"
+  },
+  "zIndex": {
+    "dropdown": 1000,
+    "overlay": 1200,
+    "modal": 1300,
+    "toast": 1500,
+    "tooltip": 1600
+  }
+}
