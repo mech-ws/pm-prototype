@@ -145,6 +145,9 @@ Prototype/*.pen.bak
 # HTML 预览（运行时生成）
 PM_Agent/state/prd_preview*.html
 
+# 内部流程文档（不公开）
+GIT_WORKFLOW.md
+
 # ==================== 私有内容（不提交到远程） ====================
 # PRD 目录内容（保留目录结构）
 PRD/*
