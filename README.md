@@ -55,7 +55,7 @@ PM-Prototype/
 ├── PM_Agent/                 # Agent 编排与状态
 │   ├── AGENT.md
 │   ├── skill_registry.json
-│   ├── scripts/              # 如 link_cursor_skills.py
+│   ├── scripts/              # 如 bootstrap.py
 │   └── state/
 │       ├── README.md
 │       └── working_spec.template.json
@@ -86,25 +86,20 @@ PM-Prototype/
    git checkout cursor
    ```
 
-2. **用 Cursor 打开仓库根目录**，阅读根目录 [`AGENTS.md`](AGENTS.md)。
+2. **用 Cursor 打开仓库根目录**，阅读 [`AGENTS.md`](AGENTS.md)；按 Demo 跑通见 [`QUICKSTART.md`](QUICKSTART.md)。
 
-3. **初始化 PM Agent 状态**
+3. **初始化 PM Agent 状态**（需求真源 + Cursor Skills 联接）
    ```powershell
-   Copy-Item PM_Agent/state/working_spec.template.json PM_Agent/state/working_spec.json
+   python PM_Agent/scripts/bootstrap.py
    ```
 
-4. **（推荐）安装 Cursor 可 `@` 的 Skills**
-   ```powershell
-   python PM_Agent/scripts/link_cursor_skills.py
-   ```
-
-5. **安装原型依赖**（可选）
+4. **安装原型依赖**（可选）
    ```bash
    cd Prototype/vue3-app
    npm install
    ```
 
-6. **启动原型开发服务器**（可选）
+5. **启动原型开发服务器**（可选）
    ```bash
    npm run dev
    ```

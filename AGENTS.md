@@ -2,19 +2,17 @@
 
 在 Cursor 中打开本仓库根目录后，Agent 须遵守 `PM_Agent/AGENT.md` 与各 `skills/*/SKILL.md`。
 
+**第一次跑通**：见 [`QUICKSTART.md`](QUICKSTART.md)（Demo：会议室预订后台，含可复制对话脚本）。
+
 ## 首次初始化
 
-1. **Working Spec**（若尚无 `working_spec.json`）：
+在仓库根目录执行一次：
 
 ```powershell
-Copy-Item PM_Agent/state/working_spec.template.json PM_Agent/state/working_spec.json
+python PM_Agent/scripts/bootstrap.py
 ```
 
-2. **安装可在 Agent 中 `@` 到的 Skills**（本机 junction，不提交到 Git）：
-
-```powershell
-python PM_Agent/scripts/link_cursor_skills.py
-```
+会创建本机 `PM_Agent/state/working_spec.json`（若尚不存在），并把 `skills/` 联接至 `.cursor/skills/`。需要重置需求真源时加 `--force-spec`。
 
 ## 命令（须写在消息开头）
 
@@ -33,7 +31,7 @@ python PM_Agent/scripts/link_cursor_skills.py
 ## Skills 目录
 
 - **真源**：`skills/<技能目录>/SKILL.md`
-- **Cursor 入口**：运行 `link_cursor_skills.py` 后，`.cursor/skills/` 联接至上述目录，便于 `@` 引用。
+- **Cursor 入口**：运行 `bootstrap.py` 后，`.cursor/skills/` 联接至上述目录，便于 `@` 引用。
 
 ## Vue3 预览
 

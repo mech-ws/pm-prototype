@@ -14,8 +14,8 @@ def repo_root() -> str:
     return os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 
 
-def main() -> int:
-    root = repo_root()
+def link_cursor_skills(root: str | None = None) -> int:
+    root = root or repo_root()
     skills_dir = os.path.join(root, "skills")
     cursor_skills = os.path.join(root, ".cursor", "skills")
 
@@ -59,6 +59,10 @@ def main() -> int:
 
     print(f"Done. Cursor skills dir: {cursor_skills}")
     return 0
+
+
+def main() -> int:
+    return link_cursor_skills()
 
 
 if __name__ == "__main__":

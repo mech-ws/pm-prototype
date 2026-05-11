@@ -1,25 +1,22 @@
 {
   "schema_version": 1,
-  "unit_def_version": 1,
-  "paths": {
-    "working_spec": "PM_Agent/state/working_spec.json",
-    "prd": "PRD/prd.md",
-    "changes": "PRD/changes.md"
+  "meta": {
+    "project_title": "",
+    "last_updated": "",
+    "locale": "zh-CN"
   },
-  "baseline": {
-    "computed_at": "",
-    "working_spec_last_updated": "",
-    "spec_hash": "",
-    "unit_hashes": {}
+  "maturity": {
+    "ra_state": "RA0",
+    "gates_passed": []
   },
-  "current": {
-    "computed_at": "",
-    "working_spec_last_updated": "",
-    "spec_hash": "",
-    "unit_hashes": {}
+  "confirmed": {
+    "goals": [],
+    "success_metrics": [],
+    "scope_in": [],
+    "scope_out": [],
+    "pages": []
   },
-  "pending": {
-    "updated_at": "",
-    "units": []
-  }
+  "assumptions": [],
+  "open_questions": [],
+  "decisions": []
 }
