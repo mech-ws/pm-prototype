@@ -39,7 +39,7 @@ description: "把本轮 /talk 结论写入 Working Spec（Confirmed/Assumption/O
 ## 组件清单写入（强制）
 - 对 `confirmed.pages[]` 的每个页面：必须维护 `ui_components` 字段（数组，且非空）
   - 每个组件项必须包含：
-    - pat_component_id：必须精确命中 `.trae/skills/pat-pencil/components.md` 的"组件索引（按 ID / 场景）"表格第一列（组件/区块）
+    - pat_component_id：必须精确命中 `skills/pat-pencil/components.md` 的"组件索引（按 ID / 场景）"表格第一列（组件/区块）
     - type：组件类型，必须为"中文(English)"格式（例如：表格(Table)、表单(Form)、树(Tree)、弹窗(Modal)、抽屉(Drawer)）
   - 允许可选字段：purpose（该组件在本页承担的职责，1 句话）
 - 禁止自由发挥组件：不得发明不在 `pat-pencil/components.md` 索引里的 pat_component_id
@@ -79,7 +79,7 @@ description: "把本轮 /talk 结论写入 Working Spec（Confirmed/Assumption/O
 
 ### 更新规则（每轮 /talk 收束后执行）
 - 前置：仅当本轮 Working Spec 写入成功后才允许更新状态文件；若写入失败，不得改动状态文件
-- 必须调用脚本更新状态文件：`python .trae/skills/spec_update/scripts/update_prd_write_state.py`
+- 必须调用脚本更新状态文件：`python skills/spec_update/scripts/update_prd_write_state.py`
 - 脚本会计算本轮 Working Spec 的指纹并写入 state.current 与 pending.units
 - 首次建立 baseline（仅当 baseline.spec_hash 为空）：
   - baseline = current（作为“变更跟踪起点”）

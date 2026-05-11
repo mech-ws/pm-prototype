@@ -1,0 +1,17 @@
+---
+description: PM Prototype — 编排协议、状态真源（Cursor 分支）
+alwaysApply: true
+---
+
+# PM Prototype
+
+## 编排与真源
+
+- 用户消息以 `/talk`、`/spec`、`/write-pre`、`/write`、`/write new`、`/html`、`/pux`、`/vue3` 等开头时：**严格按** `PM_Agent/AGENT.md` 执行（命令匹配、输入源、允许写入的路径、跨 Skill 顺序、失败即停）。
+- **唯一真相源**：`PM_Agent/state/working_spec.json`。若缺失，提示执行：`Copy-Item PM_Agent/state/working_spec.template.json PM_Agent/state/working_spec.json`
+- Skill 执行细则：`skills/*/SKILL.md`；索引：`PM_Agent/skill_registry.json`
+- 总览与命令表：根目录 `AGENTS.md`
+
+## 工程约束
+
+- 完整条款见同目录 `project-engineering.mdc`（与工程约束合并为 Cursor Rules）。

@@ -2,6 +2,8 @@
 
 🚀 **AI 驱动的产品经理原型工具** - 通过自然语言对话快速生成产品需求文档（PRD）和可交互原型
 
+> **分支说明**：当前为 **`cursor` 分支** — Skills 位于 `skills/`，配套 Cursor Rules 与 [`AGENTS.md`](AGENTS.md)。若你需要旧版 **Trae + `.trae/skills`** 目录结构，请切换到 **`master`** 分支。
+
 ---
 
 ## 📖 简介
@@ -46,23 +48,22 @@ PM Prototype 是一个智能化的产品经理工具箱，通过 AI Agent 辅助
 ---
 
 ## 📦 项目结构
-**pat-pencil和prd-render-vue3中分别有UX规范，根据自己项目情况，让AI直接条件即可**
+**pat-pencil 与 prd-render-vue3 中含 UX 规范，可按项目让 AI 引用。**
+
 ```
 PM-Prototype/
-├── PM_Agent/              # AI Agent 配置
-│   ├── AGENT.md          # Agent 编排协议
-│   ├── skill_registry.json # Skills 注册表
-│   └── state/            # 运行时状态
+├── PM_Agent/                 # Agent 编排与状态
+│   ├── AGENT.md
+│   ├── skill_registry.json
+│   ├── scripts/              # 如 link_cursor_skills.py
+│   └── state/
 │       ├── README.md
 │       └── working_spec.template.json
-├── PRD/                   # 产品需求文档（运行时生成）
-│   └── .gitkeep
-├── Prototype/             # 原型文件
-│   ├── vue3-app/         # Vue3 原型工程（运行时生成）
-│   └── .gitkeep
-├── .trae/                 # Trae Rule 与 Skills
-│   ├── rules/
-│   └── skills/
+├── skills/                   # Skills（各子目录含 SKILL.md）
+├── .cursor/rules/            # Cursor 项目规则（随仓库提交）
+├── PRD/                      # 运行时生成（默认不提交内容）
+├── Prototype/
+├── AGENTS.md                 # Cursor 快速上手
 ├── README.md
 └── LICENSE
 ```
@@ -73,30 +74,37 @@ PM-Prototype/
 
 ### 前置要求
 
-- Node.js 16+ 
-- npm 或 yarn
-- Trae IDE
+- **Cursor**（推荐）或 Trae / 其他编辑器
+- Node.js 16+、npm 或 yarn（仅本地跑 **Vue3 原型**时需要）
 
 ### 安装步骤
 
-1. **克隆仓库**
+1. **克隆并切换到本分支**
    ```bash
    git clone https://github.com/patsyang/pm-prototype.git
    cd pm-prototype
+   git checkout cursor
    ```
 
-2. **初始化 PM Agent 状态**
+2. **用 Cursor 打开仓库根目录**，阅读根目录 [`AGENTS.md`](AGENTS.md)。
+
+3. **初始化 PM Agent 状态**
    ```powershell
    Copy-Item PM_Agent/state/working_spec.template.json PM_Agent/state/working_spec.json
    ```
 
-3. **安装原型依赖**（可选）
+4. **（推荐）安装 Cursor 可 `@` 的 Skills**
+   ```powershell
+   python PM_Agent/scripts/link_cursor_skills.py
+   ```
+
+5. **安装原型依赖**（可选）
    ```bash
    cd Prototype/vue3-app
    npm install
    ```
 
-4. **启动原型开发服务器**（可选）
+6. **启动原型开发服务器**（可选）
    ```bash
    npm run dev
    ```
@@ -143,16 +151,16 @@ AI 会：
 /pux
 ```
 
-生成 Pencil 原型文件（`.pen`），使用 Trae 的 Pencil 插件进行可视化设计。
+生成 Pencil 原型文件（`.pen`），需在编辑器中安装 **Pencil** 扩展并配置 **Pencil MCP**（Cursor 与 VS Code 系通常可用同类扩展）。
 
 **Pencil 原型特点**：
 - 🎨 可视化线框图设计
 - 📐 快速页面布局草图
 - 🔗 页面间跳转关系
-- 💾 在 Trae 中直接编辑和预览
+- 💾 在编辑器内编辑和预览
 
 **使用 Pencil 原型**：
-1. 在 Trae 中打开生成的 `.pen` 文件
+1. 在 Cursor 中打开生成的 `.pen` 文件
 2. 使用 Pencil 插件编辑线框图
 3. 导出为图片或 PDF 用于分享
 

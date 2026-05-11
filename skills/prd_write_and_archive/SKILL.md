@@ -70,7 +70,7 @@ description: "按 /write [new] 规则写入 PRD/ 并生成 vNNN 归档。用于�
   - 禁止全量重写 PRD：不得要求“重新生成整个 PRD Markdown 再 diff”
   - 只允许对 `pending.units` 涉及的 unit 段落做替换式写入（Route A：单文件 PRD + 稳定锚点替换）
 - 在写入 `PRD/prd.md` 前，必须检查 `PRD/changes.md` 是否存在：
-  - 不存在：必须先创建，并用模板文件 `.trae/skills/prd_write_and_archive/references/changes_md_template.md` 覆盖写入
+  - 不存在：必须先创建，并用模板文件 `skills/prd_write_and_archive/references/changes_md_template.md` 覆盖写入
   - 存在：保留原内容
 - 在成功写入 `PRD/prd.md` 后，必须在 `PRD/changes.md` 追加 1 条变更记录：
   - 必须以 `PM_Agent/state/prd_write_state.json` 的 `pending.units` 作为变更输入，按 unit 逐条列出 changes 的 details（页面/全局块）
@@ -88,7 +88,7 @@ description: "按 /write [new] 规则写入 PRD/ 并生成 vNNN 归档。用于�
   - 存在：必须一并归档为 `PRD/archive/changes_vNNN.md`（与 `prd_vNNN.md` 的 NNN 一致）
   - 不存在：无需创建归档文件
 - 在完成归档并写入最新 `PRD/prd.md` 后，必须重置 `PRD/changes.md`：
-  - 用模板文件 `.trae/skills/prd_write_and_archive/references/changes_md_template.md` 覆盖写入（新基线）
+  - 用模板文件 `skills/prd_write_and_archive/references/changes_md_template.md` 覆盖写入（新基线）
   - 必须在 `changes.md` 追加 1 条变更记录，记录类型为"基线重置"，并包含字段：`reset_reason="new 模式"`，`implication="HTML 原型需重新开发，不得受旧变更记录影响"`
 - 在完成归档并写入最新 `PRD/prd.md` 后，必须“重置” `PM_Agent/state/prd_write_state.json`：
   - baseline 写入“本次成功写入时刻”的指纹（不得读取旧 state；如 state 不存在则必须创建）
@@ -97,7 +97,7 @@ description: "按 /write [new] 规则写入 PRD/ 并生成 vNNN 归档。用于�
 
 ### 变更记录模板（强制）
 当需要新建或重置 `PRD/changes.md` 时，必须使用以下模板文件覆盖写入：
-- 模板文件：`.trae/skills/prd_write_and_archive/references/changes_md_template.md`
+- 模板文件：`skills/prd_write_and_archive/references/changes_md_template.md`
 - 禁止修改模板文件结构；必须包含且仅包含三个章节（按顺序）：`## 元信息`、`## 变更条目（待应用）`、`## 已应用归档`
 
 ### 写入要求（强制）

@@ -75,7 +75,7 @@ description: "从 Working Spec 编译生成 PRD Markdown（单文件 PRD，作�
 - Gate B：后台硬约束必须存在；缺失不得用 `TBD` 糊弄，必须触发“写入拒绝”并给出缺口清单
 - 每个页面必须包含（Gate C）：
   - 页面结构（导航层级）
-  - 组件清单（每个组件写清 pat_component_id、类型、位置、数据源、权限；pat_component_id 必须来自 `.trae/skills/pat-pencil/components.md` 的组件索引）
+  - 组件清单（每个组件写清 pat_component_id、类型、位置、数据源、权限；pat_component_id 必须来自 `skills/pat-pencil/components.md` 的组件索引）
   - 交互（触发→校验→请求→成功/失败反馈→审计事件）
   - 弹窗与交互状态（强制）：对于涉及"二次确认"的敏感操作（发布/归档/回退/停用/硬删除/审核接受或退回/提交分配等），必须输出结构化弹窗描述，包含 modal_id、场景、触发、标题、内容、按钮、确认后动作、取消后动作
   - 状态与边界（加载/空/无权限/失败/部分成功）

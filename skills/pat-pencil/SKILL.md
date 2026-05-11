@@ -70,7 +70,7 @@ description: /pux 生成/更新 Pencil 原型（.pen）；仅当用户显式输�
 - 调用 `mcp_pencil_get_editor_state({ include_schema: false })`
 - 失败时输出错误信息并停止：
   ```
-  ❌ Pencil MCP 不可用。请检查：1) Pencil 扩展是否安装启用；2) 是否已打开 .pen 文件；3) 尝试重启 Trae。
+  ❌ Pencil MCP 不可用。请检查：1) Pencil 扩展是否安装启用；2) 是否已打开 .pen 文件；3) 尝试重启 Cursor。
   ```
 
 ### P1 Frame 覆盖率

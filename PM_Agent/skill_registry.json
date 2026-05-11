@@ -5,7 +5,7 @@
       "name": "requirements_diagnose",
       "version": "1.0.0",
       "description": "诊断需求成熟度（RA0~RA5）与反模式，给出缺口与 1~3 个关键问题。",
-      "spec_source": ".trae/skills/requirements_diagnose/SKILL.md",
+      "spec_source": "skills/requirements_diagnose/SKILL.md",
       "triggers": [
         "进入新主题",
         "出现漂移/争议",
@@ -31,7 +31,7 @@
       "name": "spec_update",
       "version": "1.0.0",
       "description": "把本轮对话结论与诊断输出合并进 Working Spec（三分法强制）。",
-      "spec_source": ".trae/skills/spec_update/SKILL.md",
+      "spec_source": "skills/spec_update/SKILL.md",
       "triggers": ["每轮 /talk 结束"],
       "inputs": {
         "round_summary": "string",
@@ -52,7 +52,7 @@
       "name": "prd_compile_ai",
       "version": "1.0.0",
       "description": "从 Working Spec 编译生成单文件 PRD Markdown（用于 write-pre 的预览稿或 write 的交付稿）。",
-      "spec_source": ".trae/skills/prd_compile_ai/SKILL.md",
+      "spec_source": "skills/prd_compile_ai/SKILL.md",
       "triggers": ["/write", "/write new", "/write-pre", "/write-pre update"],
       "inputs": { "working_spec": "object" },
       "outputs": { "prd_markdown": "string" },
@@ -66,7 +66,7 @@
       "name": "prd_render_html",
       "version": "1.0.0",
       "description": "将 PRD Markdown 作为业务需求输入，生成可直接打开的 HTML 原型（single_entry=单文件，multi_entry=多文件，用于讨论中验证流程与规则）。",
-      "spec_source": ".trae/skills/prd_render_html/SKILL.md",
+      "spec_source": "skills/prd_render_html/SKILL.md",
       "triggers": ["/html"],
       "inputs": {
         "prd_markdown": "string",
@@ -85,7 +85,7 @@
       "name": "prd-render-vue3",
       "version": "1.0.0",
       "description": "基于正式 PRD/prd.md 与可选 changes.md 生成或增量更新正式 Vue3 前端原型工程（固定输出到 Prototype/vue3-app）。",
-      "spec_source": ".trae/skills/prd-render-vue3/SKILL.md",
+      "spec_source": "skills/prd-render-vue3/SKILL.md",
       "triggers": ["/vue3", "显式调用正式Vue3原型", "需要基于 PRD/prd.md 生成/编辑正式 Vue3 原型"],
       "inputs": {
         "prd_markdown": "string",
@@ -101,15 +101,15 @@
         "files": ["Prototype/vue3-app/**"]
       },
       "references": [
-        ".trae/skills/prd-render-vue3/SKILL.md",
-        ".trae/skills/prd-render-vue3/references/workflow.md"
+        "skills/prd-render-vue3/SKILL.md",
+        "skills/prd-render-vue3/references/workflow.md"
       ]
     },
     {
       "name": "backend_needs",
       "version": "1.0.0",
       "description": "按页面/组件输出后端数据与状态需求清单（只写 what，不写 how）。",
-      "spec_source": ".trae/skills/backend_needs/SKILL.md",
+      "spec_source": "skills/backend_needs/SKILL.md",
       "triggers": ["研发对齐前", "接口讨论前"],
       "inputs": {
         "pages": "object[]",
@@ -127,7 +127,7 @@
       "name": "event_governance_guardrails",
       "version": "1.0.0",
       "description": "生成审计/行为事件清单与字段规范（No PII、命名规则、禁止项）。",
-      "spec_source": ".trae/skills/event_governance_guardrails/SKILL.md",
+      "spec_source": "skills/event_governance_guardrails/SKILL.md",
       "triggers": ["出现需审计的关键操作", "涉及导出/变更/权限控制"],
       "inputs": {
         "actions": "string[]",
@@ -145,18 +145,18 @@
       "name": "pat-pencil",
       "version": "1.0.0",
       "description": "使用 Pencil MCP 构建 UI 设计的工作流与组件库（系统设计中的 prototype_pencil 在当前环境对应此 Skill）。",
-      "spec_source": ".trae/skills/pat-pencil/SKILL.md",
+      "spec_source": "skills/pat-pencil/SKILL.md",
       "triggers": ["/pux", "显式调用原型绘制", "需要基于 PRD/prd.md 生成/编辑原型"],
       "inputs": { "prd_ai_markdown": "string" },
       "outputs": { "pen_file": "file" },
       "side_effects": { "writes_files": true, "files": ["*.pen"] },
-      "references": [".trae/skills/pat-pencil/SKILL.md"]
+      "references": ["skills/pat-pencil/SKILL.md"]
     },
     {
       "name": "prd_write_and_archive",
       "version": "1.0.0",
       "description": "执行 write/write-pre 的落盘策略与版本归档（prd.md 或 prd_pre.md），在门禁不通过时拒绝写入。",
-      "spec_source": ".trae/skills/prd_write_and_archive/SKILL.md",
+      "spec_source": "skills/prd_write_and_archive/SKILL.md",
       "triggers": ["写入 PRD/prd.md（编排第二步）", "写入 PRD/prd_pre.md（编排第二步）", "需要生成归档版本"],
       "inputs": {
         "target": "final|pre",

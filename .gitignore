@@ -132,7 +132,10 @@ dist/
 *.min.css
 
 # ==================== 项目特定 ====================
-# Trae 自动生成的运行时文件
+# Cursor：本地 junction 安装（运行 PM_Agent/scripts/link_cursor_skills.py）
+.cursor/skills/
+
+# Trae 自动生成的运行时文件（若仍使用 Trae 侧插件缓存）
 .trae/documents/
 .trae/state/
 specs/

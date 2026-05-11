@@ -1,6 +1,7 @@
 # 文档定位与边界（必须先理解）
 - 本文档是“编排层协议”：定义何时执行哪些命令、允许读写哪些文件、如何调用 Skills、以及失败时如何停下
-- 本文档不是“实现细节手册”：每个 Skill 的详细工作流/门禁/增量策略，必须在对应 `.trae/skills/*/SKILL.md` 中定义
+- **Cursor 分支**：Skills 位于仓库根目录 `skills/*/SKILL.md`。在 Cursor 中打开本仓库、安装可 `@` 的 Skills 与命令说明见根目录 `AGENTS.md`。
+- 本文档不是“实现细节手册”：每个 Skill 的详细工作流/门禁/增量策略，必须在对应 `skills/*/SKILL.md` 中定义
 - 唯一真相源（强制）：`PM_Agent/state/working_spec.json`
   - 只允许“有证据/可判定”的结论进入 confirmed
   - Working Spec 全文禁止出现 `TBD`；不确定只能进入 assumptions/open_questions
@@ -63,7 +64,7 @@
   - 文件写入边界（哪些命令允许写哪些目录）
   - 门禁的“存在性要求”（缺什么就拒绝，而不是怎么补）
   - 跨 Skill 的编排顺序（例如：先编译再写入）
-- Skill 层（`.trae/skills/*/SKILL.md`）只写：
+- Skill 层（`skills/*/SKILL.md`）只写：
   - 具体怎么做（步骤、增量策略、校验方式、失败时输出结构）
   - 该技能允许/禁止的推导补齐规则（尤其是 `/html` 与 `/pux`）
   - 该技能自检/自动校验的上限与回滚策略
@@ -183,7 +184,7 @@
 - 每个核心功能点至少 1 条“给定/当/则”
 
 # Skills（原子能力，按需调用）
-- Skill 名称以 `.trae/skills/<dir>/SKILL.md` 的 `name` 为准；本文档只规定“什么时候调用/输入输出边界”，不复述 Skill 内部流程
+- Skill 名称以 `skills/<dir>/SKILL.md` 的 `name` 为准；本文档只规定“什么时候调用/输入输出边界”，不复述 Skill 内部流程
 - 参考登记：`PM_Agent/skill_registry.json`
 
 # 失败处理（强制）
